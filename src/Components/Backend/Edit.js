@@ -2,6 +2,8 @@ import { useState, useEffect, useRef } from 'react';
 import { __ } from '@wordpress/i18n';
 import { RichText, useBlockProps } from '@wordpress/block-editor';
 
+import useIframeAssetSync from '../../../../bpl-tools/hooks/useIframeAssetSync';
+
 import Settings from './Settings/Settings';
 import Style from '../Common/Style';
 import { calculatePriceQuery } from '../../utils/functions';
@@ -11,6 +13,8 @@ const Edit = props => {
 
 	const { currency, maxQuantity, unitPrice, unitPriceQuery, quantityLabel, totalPriceLabel, heading } = attributes;
 	const blockProps = useBlockProps();
+
+	useIframeAssetSync(['pclb-price-calculator-editor-style-css', 'pclb-price-calculator-style-css']);
 
 	const [quantity, setQuantity] = useState(parseInt(maxQuantity / 2));
 	const totalPriceRef = useRef(null);

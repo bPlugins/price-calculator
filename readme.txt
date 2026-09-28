@@ -1,9 +1,9 @@
-=== Price Calculator Block – Calculate Price Based on Quantity or Options ===
+=== Price Calculator Block – Give customers instant price estimates ===
 Contributors: bplugins, abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, price calculator, price calculate, quantity calculator, Gutenberg block
 Requires at least: 6.5
-Tested up to: 7.0
+Tested up to: 7.1
 Stable tag: 1.1.1
 Requires PHP: 7.4
 License: GPLv3 or later

@@ -1,3 +1,6 @@
 node_modules
 .env
 *.zip
+tests/php/vendor
+tests/php/junit.xml
+tests/php/.phpunit.result.cache

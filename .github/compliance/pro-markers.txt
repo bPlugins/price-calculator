@@ -1,0 +1,7 @@
+# Identifiers that only Pro code has. If one shows up in the free build, Pro code got bundled
+# into it (WordPress.org guideline 5: no locked features in the free plugin).
+# One Python regex per line; `#` starts a comment. Read by guidelines.py trialware.
+# Add a line whenever a new Pro feature gets a name of its own.
+#
+# This plugin has no Pro version (no Pro repository, no Pro or licence code in the free plugin),
+# so there is nothing to list yet.

@@ -1,0 +1,22 @@
+# Outside hosts the shipped code mentions but never contacts: links a person may click, and
+# strings inside bundled libraries. Every other host must be described under
+# "== External services ==" in readme.txt. Read by guidelines.py hosts.
+#
+# Only add a host here when nothing requests it: no fetch, no wp_remote_*, no <script>, <img>,
+# <iframe> or CSS url() that loads on its own.
+# `*.example.com` covers example.com and its subdomains.
+
+www.gnu.org           # License URI in the plugin header and the readme
+bplugins.com          # Author URI in the plugin header; "Support" and "Products" links in the block's help panel, opened only on click
+bblockswp.com         # "Read Documentation" link in the block's help panel, opened only on click
+wordpress.org         # "Rate Plugin" and B Blocks plugin-page links in the block sidebar, opened only on click
+github.com            # CSSLint rule help links inside the Ace code editor bundled in build/index.js
+www.fontspring.com    # CSSLint rule help text inside the Ace code editor
+cdnjs.cloudflare.com  # html5shiv snippet text in the Ace editor's snippet list, never loaded
+www.apple.com         # QuickTime snippet text in the Ace editor's snippet list, never loaded
+www.ibm.com           # doctype id the Ace HTML mode compares against, never loaded
+fb.me                 # prop-types error message text
+bit.ly                # Immer error message text
+# NOT listed on purpose: fonts.googleapis.com. build/view.js (front end) and build/index.js (editor)
+# @import a Google Font when a typography control has a font family chosen, so it is a real request
+# and belongs under "== External services ==" in readme.txt.

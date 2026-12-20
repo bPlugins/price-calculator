@@ -180,7 +180,7 @@ The JavaScript and CSS in the `build` folder are compiled. Their human-readable 
 
 * **Plugin source code:** [https://github.com/bPlugins/price-calculator](https://github.com/bPlugins/price-calculator)
 * **Source of each release:** every release from 1.2.0 on has a [tag](https://github.com/bPlugins/price-calculator/tags) named after its version number. The tag that matches the Stable tag above holds the exact source of this version.
-* **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [3.1.1](https://github.com/bPlugins/bpl-tools/tree/v3.1.1)
+* **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [3.1.2](https://github.com/bPlugins/bpl-tools/tree/v3.1.2)
 
 To build it yourself, with Node.js 20.19 or later:
 

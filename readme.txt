@@ -1,4 +1,4 @@
-=== Price Calculator Block – Give customers instant price estimates ===
+=== Price Calculator Block – give customers instant price estimates ===
 Contributors: bplugins, abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, price calculator, price calculate, quantity calculator, Gutenberg block
@@ -9,39 +9,47 @@ Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Create and display pricing calculator sliders on your website.
+Add a price calculator slider to WordPress. Set quantity-based pricing rules and discounts so customers see their price instantly – Gutenberg block.
 
 == Description ==
 
-Create and display pricing calculator sliders on your website. It supports all the options related to any price calculator.
-You can create different pricing rules on different quantities, e.g. if you sell 1 unit with a price of 10 then you probably offer a discount when a customer buys 5 pice, so you can create a pricing rule on the basis of the quantity.
+**Let customers slide to a quantity and see their price instantly – including your bulk discounts – right on the page.**
 
+[**Demos**](https://bblockswp.com/demo/price-calculator/)
 
-**[Demos](https://bblockswp.com/demo/price-calculator/)**
+### Why Price Calculator Block?
 
+Nobody likes emailing back and forth just to learn a price. **Price Calculator Block** lets you create and display pricing calculator sliders on your website, so visitors get an instant estimate based on the quantity they choose.
 
-= Features =
-- **Fully Customizable**: All the options you need to arrange the showcase to your liking are available here.
+You can create different pricing rules for different quantities. For example, if you sell 1 unit for 10 and offer a discount when a customer buys 5, simply set a pricing rule based on quantity – the calculator applies it automatically. Everything is configured visually in the Gutenberg editor.
 
+### Free Features
 
-= How to use =
-- First, install the Price Calculator block plugin
-- Add the Price Calculator block from the block category called "Widgets" in the Gutenberg editor.
-- You can change block settings from the right-side settings sidebar.
-- Optional: in **Tools > Price Calculator**, turn on **Load Google Fonts** if you want the fonts chosen in the Typography settings to load from Google Fonts (off by default), or turn on **Delete data on uninstall**.
-- Enjoy!
+- **Quantity-Based Pricing Rules:** Set different prices for different quantity ranges, including bulk discounts.
+- **Interactive Slider:** Visitors drag a range slider to pick a quantity and see the price update.
+- **Currency Option:** Choose the currency shown with the calculated price.
+- **Fully Customizable:** All the options you need to arrange the showcase to your liking.
 
-* For installation help click on Installation Tab
+### How to Use
 
+1. Install and activate the **Price Calculator** block plugin.
+2. Open a post or page in the Gutenberg editor.
+3. Add the **Price Calculator** block from the "Widgets" block category.
+4. Set your pricing rules and adjust the design from the right-side settings sidebar.
+5. Optional: in **Tools > Price Calculator**, turn on **Load Google Fonts** if you want the fonts chosen in the Typography settings to load from Google Fonts (off by default), or turn on **Delete data on uninstall**.
+6. Publish – your calculator is live!
 
-= Feedback =
-- Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
+### Use Cases
 
+- **Product Sellers:** Show quantity discounts for bulk orders.
+- **Service Providers:** Let clients estimate costs based on units, hours, or seats.
+- **Print & Manufacturing Shops:** Give instant quotes for different order sizes.
+
+Did you like this plugin? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback').
 
 ### Check out the Parent Plugin of this plugin-
 
 [**B Blocks**](https://bblockswp.com) – A blocks collection and page building tool for Gutenberg.
-
 
 ### Check out our other WordPress Plugins-
 
@@ -57,47 +65,53 @@ You can create different pricing rules on different quantities, e.g. if you sell
 
 [**Advanced Post Block**](https://bplugins.com/products/advanced-post-block/) – Show posts and custom posts in different layouts.
 
-
 == Installation ==
 
-= From Gutenberg Editor: =
-1. Go to the WordPress Block/Gutenberg Editor
-2. Search For **Price Calculator**
-3. Click on the **Price Calculator** to add the block
+**From your WordPress dashboard (recommended):**
 
-= Download & Upload: =
-1. Download the **Price Calculator** block plugin (*.zip file*)
-2. In your admin area, go to the Plugins menu and click on **Add New**
-3. Click on **Upload Plugin** and choose the **`price-calculator.zip`** file and click on **Install Now**
-4. Activate the plugin and Enjoy!
+1. Go to **Plugins → Add New**.
+2. Search for **"Price Calculator"**.
+3. Click **Install Now**, then **Activate**.
+4. Add the **Price Calculator** block to any post or page in the Gutenberg editor.
 
-= Manually: =
-1. Download and upload the **Price Calculator** block plugin to the **`/wp-content/plugins/`** directory
-2. Activate the plugin through the Plugins menu in WordPress
+**Manual installation:**
 
+1. Download the **Price Calculator** block plugin (.zip file).
+2. In your admin area, go to **Plugins → Add New** and click **Upload Plugin**.
+3. Choose the `price-calculator.zip` file and click **Install Now**.
+4. Activate the plugin, then add the block from the Gutenberg editor.
+
+Alternatively, upload the plugin folder to the `/wp-content/plugins/` directory and activate it through the **Plugins** menu in WordPress.
 
 == Frequently Asked Questions ==
 
-= Is Price Calculator block free? =
+= Is the Price Calculator block free? =
 
 Yes, the Price Calculator block is a free Gutenberg block plugin.
 
 = Does it work with any WordPress theme? =
 
-Yes, it will work with any standard WordPress theme.
+Yes, it works with any standard WordPress theme.
+
+= Can I create quantity-based discounts? =
+
+Yes. You can create different pricing rules for different quantities – for example, a lower unit price when a customer buys 5 instead of 1.
+
+= Can I change the currency? =
+
+Yes, the block includes an option to set the currency displayed with the price.
 
 = Can I change block settings? =
 
-Yes, you can change block settings from the Gutenberg block editor's right sidebar.
+Yes, you can change all block settings from the Gutenberg block editor's right sidebar.
 
-= How many times can I reuse a block? =
+= How many times can I reuse the block? =
 
-You can use unlimited times as you want.
+You can use the block an unlimited number of times across your site.
 
 = Where can I get support? =
 
-You can post your questions on the [support forum here](https://wordpress.org/support/plugin/price-calculator/)
-
+You can post your questions on the [support forum here](https://wordpress.org/support/plugin/price-calculator/).
 
 == Screenshots ==
 
@@ -105,7 +119,6 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 2. Customize Range
 3. Customize
 4. Settings
-
 
 == Changelog ==
 
@@ -115,7 +128,8 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * **Security:** Colour, width, alignment and shadow values are checked before they reach the block's CSS.
 * **Fix:** Scripts and styles are versioned with the plugin version instead of a timestamp.
 * **Performance:** Smaller editor script; unused code-editor and Pro-label code is no longer bundled.
-* **Readme:** New External services and Source Code sections, and the bundled libraries listed.
+* **Fix:** The block's stylesheet no longer changes the Dashicons font elsewhere on the page.
+* **Readme:** Refreshed description, new External services and Source Code sections, and the bundled libraries listed.
 
 = 1.1.1 - 14 Jun 26 =
 * **Update:** Block API Version 3
@@ -153,6 +167,11 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 = 1.0.0 =
 * Initial Release.
+
+== Upgrade Notice ==
+
+= 1.2.0 =
+Google Fonts are now off by default. If your calculators use a Google font, turn on Load Google Fonts in Tools > Price Calculator.
 
 
 == Source Code ==

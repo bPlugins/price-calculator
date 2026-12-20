@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Price Calculator Block – Give customers instant price estimates
+ * Plugin Name: Price Calculator Block – give customers instant price estimates
  * Description: Calculate price of products based on quantity
  * Version: 1.2.0
  * Author: bplugins

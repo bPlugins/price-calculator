@@ -160,7 +160,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 The JavaScript and CSS in the `build` folder are compiled. Their human-readable source (the `src` folder) and the build tools (`package.json`, `webpack.config.js` and `babel.config.js`) are public on GitHub:
 
 * **Plugin source code:** [https://github.com/bPlugins/price-calculator](https://github.com/bPlugins/price-calculator)
-* **Source of this version:** [tag 1.2.0](https://github.com/bPlugins/price-calculator/tree/1.2.0). Every release has a tag named after its version number.
+* **Source of each release:** every release from 1.2.0 on has a [tag](https://github.com/bPlugins/price-calculator/tags) named after its version number. The tag that matches the Stable tag above holds the exact source of this version.
 * **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [3.1.1](https://github.com/bPlugins/bpl-tools/tree/v3.1.1)
 
 To build it yourself, with Node.js 20.19 or later:

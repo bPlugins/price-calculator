@@ -4,7 +4,7 @@
   "name": "pclb/price-calculator",
   "title": "Price Calculator",
   "description": "Calculate price of products based on quantity.",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "category": "widgets",
   "keywords": [
     "calculate price",

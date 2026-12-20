@@ -46,16 +46,15 @@ class PluginTest extends WP_UnitTestCase {
 	}
 
 	/**
-	 * The version constant's release value is the header version (with WP_DEBUG it is time(), to bust caches).
+	 * The version constant is the header version, also with WP_DEBUG (asset versions are never time()).
 	 */
 	public function test_version_constant_matches_header() {
 		$main = file_get_contents( PCLB_DIR_PATH . 'plugin.php' ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
 
 		$this->assertSame( 1, preg_match( "/define\(\s*'PCLB_VERSION'[^;]*'(\d+\.\d+\.\d+)'\s*\)/", $main, $m ), 'PCLB_VERSION names a version' );
 		$this->assertSame( $this->headerVersion(), $m[1] );
-		if ( ! WP_DEBUG ) {
-			$this->assertSame( $this->headerVersion(), PCLB_VERSION );
-		}
+		$this->assertSame( $this->headerVersion(), PCLB_VERSION );
+		$this->assertStringNotContainsString( 'time()', $main );
 	}
 
 	/**

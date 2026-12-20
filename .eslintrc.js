@@ -17,7 +17,9 @@ module.exports = {
 	globals: {
 		wp: 'readonly',
 		jQuery: 'readonly',
-		lodash: 'readonly'
+		lodash: 'readonly',
+		pclbgooglefonts: 'readonly',
+		pclbgooglefontsurl: 'readonly'
 	},
 	parserOptions: {
 		ecmaFeatures: {

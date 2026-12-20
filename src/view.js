@@ -5,6 +5,11 @@ import './style.scss';
 import Style from './Components/Common/Style';
 import { calculatePriceQuery } from './utils/functions';
 import { sanitizeHTML } from '../../bpl-tools/utils/common';
+import { setGoogleFonts } from '../../bpl-tools/utils/googleFonts';
+import { getGoogleFonts } from './utils/googleFonts';
+
+// No Google Fonts request on the site until an administrator turned on "Load Google Fonts"
+setGoogleFonts(getGoogleFonts());
 
 document.addEventListener('DOMContentLoaded', () => {
 	const priceCalculatorEls = document.querySelectorAll('.wp-block-pclb-price-calculator');

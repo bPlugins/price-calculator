@@ -23,6 +23,6 @@ Branches: `development` (all files, daily work) → `testing` (shipping files on
 - PHPUnit: `composer install -d tests/php`, then with the WordPress test suite checked out: `WP_TESTS_DIR=/path/to/wordpress-develop/tests/phpunit tests/php/vendor/bin/phpunit -c tests/php/phpunit.xml.dist`.
 - WordPress.org guidelines: `python3 .github/compliance/guidelines.py <check> --free --offline` (checks: trialware, hosts, links, readme, code, package, i18n, freemius).
 
-Shipping list lives in two places — keep them in sync: `package.json` → `zip` (`build languages index.php plugin.php readme.txt`), and `SHIP=(...)` in `bin/push-testing.sh` + `bin/release.sh`.
+Shipping list lives in two places — keep them in sync: `package.json` → `zip` (`build includes languages index.php plugin.php readme.txt uninstall.php`), and `SHIP=(...)` in `bin/push-testing.sh` + `bin/release.sh`.
 
 Price Calculator Block has no Pro version. The coexistence job still runs: `tests/ci/pro-stub` is placed at `price-calculator-pro/plugin.php` and `tests/ci/coexist.sh` checks the plugin keeps working beside it.

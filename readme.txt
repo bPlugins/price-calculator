@@ -3,11 +3,11 @@ Contributors: bplugins, abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, price calculator, price calculate, quantity calculator, Gutenberg block
 Requires at least: 6.5
-Tested up to: 7.1
-Stable tag: 1.1.1
+Tested up to: 7.2
+Stable tag: 1.2.0
 Requires PHP: 7.4
 License: GPLv3 or later
-License URI: http://www.gnu.org/licenses/gpl-3.0.html
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 Create and display pricing calculator sliders on your website.
 
@@ -28,6 +28,7 @@ You can create different pricing rules on different quantities, e.g. if you sell
 - First, install the Price Calculator block plugin
 - Add the Price Calculator block from the block category called "Widgets" in the Gutenberg editor.
 - You can change block settings from the right-side settings sidebar.
+- Optional: in **Tools > Price Calculator**, turn on **Load Google Fonts** if you want the fonts chosen in the Typography settings to load from Google Fonts (off by default), or turn on **Delete data on uninstall**.
 - Enjoy!
 
 * For installation help click on Installation Tab
@@ -108,6 +109,14 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.2.0 - 21 Dec 26 =
+* **New:** Settings page (Tools > Price Calculator) with Load Google Fonts and Delete data on uninstall.
+* **Privacy:** Google Fonts are off by default and load only after an administrator turns them on.
+* **Security:** Colour, width, alignment and shadow values are checked before they reach the block's CSS.
+* **Fix:** Scripts and styles are versioned with the plugin version instead of a timestamp.
+* **Performance:** Smaller editor script; unused code-editor and Pro-label code is no longer bundled.
+* **Readme:** New External services and Source Code sections, and the bundled libraries listed.
+
 = 1.1.1 - 14 Jun 26 =
 * **Update:** Block API Version 3
 
@@ -148,16 +157,48 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Source Code ==
 
-You can find the source code, report bugs, and contribute to the development of this plugin on our GitHub repository:
-[**Price Calculator on GitHub**](https://github.com/bPlugins/price-calculator)
+The JavaScript and CSS in the `build` folder are compiled. Their human-readable source (the `src` folder) and the build tools (`package.json`, `webpack.config.js` and `babel.config.js`) are public on GitHub:
+
+* **Plugin source code:** [https://github.com/bPlugins/price-calculator](https://github.com/bPlugins/price-calculator)
+* **Source of this version:** [tag 1.2.0](https://github.com/bPlugins/price-calculator/tree/1.2.0). Every release has a tag named after its version number.
+* **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [3.1.1](https://github.com/bPlugins/bpl-tools/tree/v3.1.1)
+
+To build it yourself, with Node.js 20.19 or later:
+
+1. Download or clone both repositories above, at the tag of this version for the plugin and the named version for `bpl-tools`, and put the `price-calculator` and `bpl-tools` folders side by side in the same parent folder.
+2. In `bpl-tools`, run `npm install --legacy-peer-deps`.
+3. In `price-calculator`, run `npm install`, then `npm run build`.
+4. The compiled files are written to `build`.
+
+You can also report bugs and contribute on GitHub.
+
+
+== External services ==
+
+This plugin can connect to the service below. It is contacted only after the action described for it, and nothing is contacted when the plugin is simply installed and active.
+
+= Google Fonts (fonts.googleapis.com and fonts.gstatic.com) =
+Off by default. Fonts load from Google only after an administrator turns on **Load Google Fonts** on the plugin's Settings page (Tools > Price Calculator), and only for a price calculator that has a font family chosen in its Typography settings. While it is off, nothing is requested from Google and a chosen font shows only if your theme or the visitor's device has it.
+
+* **When:** Only while Load Google Fonts is on, when a page that shows such a calculator is opened, in the editor and on your site.
+* **Data sent:** The browser of the person viewing the page requests the font from Google, which receives the font name, their IP address, and their browser details.
+* **Terms of service:** https://developers.google.com/fonts/terms
+* **Privacy policy:** https://policies.google.com/privacy
+
+The links in the block's Help panel (documentation, support, reviews and other plugins) and in this readme open only when clicked.
 
 
 == Third-Party Libraries ==
 
 This plugin bundles the following third-party JavaScript libraries.
 
+= Libraries bundled into the build =
+These are compiled into the JavaScript in `build/`. Their readable source is in `node_modules` after the build steps under Source Code.
+
+* **Immer 11.2.14:** Updates the price rules in the block settings, compiled into `build/index.js`. MIT. https://github.com/immerjs/immer
+* **dnd kit (core 6.3.1, sortable 10.0.0, modifiers 9.0.0, utilities 3.2.2):** Drag-and-drop sorting of the price rules in the editor. MIT. https://github.com/clauderic/dnd-kit
+
 = bpl-tools =
 * Source / GitHub: https://github.com/bPlugins/bpl-tools
 * License: GPL-2.0-or-later – https://www.gnu.org/licenses/gpl-2.0.html
-* Purpose: Shared utility library providing admin dashboard components and common Gutenberg editor controls.
-* External Services: The library may connect to bPlugins, WordPress.org, and Freemius services for product data and checkout functionality. See full details: https://github.com/bPlugins/bpl-tools#external-requests--why-they-are-made
+* Purpose: Shared library of the block editor controls and the Settings page. In this plugin it makes no requests of its own; Google Fonts is listed under External services.

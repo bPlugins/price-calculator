@@ -1,4 +1,8 @@
 import { getBackgroundCSS, getBorderCSS, getShadowCSS, getSpaceCSS, getTypoCSS } from '../../../../bpl-tools/utils/getCSS';
+import { sanitizeCSSValue } from '../../../../bpl-tools/utils/common';
+
+// Attribute values go into a <style> element: only plain CSS values, no braces, semicolons, url() or @import
+const css = sanitizeCSSValue;
 
 const Style = ({ attributes, id }) => {
 	const { width, alignment, background, textAlign, padding, border, shadow, headingTypo, headingColor, numberTypo, labelTypo, numberLabelColor, rangeWidth, rangeTrackBG, rangeThumbBG } = attributes;
@@ -22,27 +26,27 @@ const Style = ({ attributes, id }) => {
 		${getTypoCSS(`${quantitySl} .pclbQuantityLabel, ${totalSl} .pclbTotalLabel`, labelTypo)?.styles}
 
 		${mainSl}{
-			text-align: ${alignment};
+			text-align: ${css(alignment)};
 		}
 		${calculatorSl}{
-			width: ${['0px', '0%', '0em'].includes(width) ? 'auto' : width};
+			width: ${['0px', '0%', '0em'].includes(width) ? 'auto' : css(width)};
 			${getBackgroundCSS(background)}
-			text-align: ${textAlign};
+			text-align: ${css(textAlign)};
 			padding: ${getSpaceCSS(padding)};
 			${getBorderCSS(border)}
-			box-shadow: ${getShadowCSS(shadow)};
+			box-shadow: ${css(getShadowCSS(shadow)) || 'none'};
 		}
 		${calculatorSl} .pclbHeading{
-			color: ${headingColor};
+			color: ${css(headingColor)};
 		}
 		
 		${quantitySl},
 		${totalSl}{
-			color: ${numberLabelColor};
+			color: ${css(numberLabelColor)};
 		}
 
 		${quantityRangeSl}{
-			width: ${rangeWidth}
+			width: ${css(rangeWidth)};
 		}
 
 		${quantityRangeSl}:focus::-webkit-slider-runnable-track{ ${rangeTrackBGStyle} }

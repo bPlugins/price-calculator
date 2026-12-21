@@ -7,15 +7,12 @@
 # `*.example.com` covers example.com and its subdomains.
 
 www.gnu.org           # License URI in the plugin header and the readme
-bplugins.com          # Author URI in the plugin header; "Support" and "Products" links in the block's help panel, opened only on click
-bblockswp.com         # "Read Documentation" link in the block's help panel, opened only on click
-wordpress.org         # "Rate Plugin" and B Blocks plugin-page links in the block sidebar, opened only on click
-github.com            # CSSLint rule help links inside the Ace code editor bundled in build/index.js
-www.fontspring.com    # CSSLint rule help text inside the Ace code editor
-cdnjs.cloudflare.com  # html5shiv snippet text in the Ace editor's snippet list, never loaded
-www.apple.com         # QuickTime snippet text in the Ace editor's snippet list, never loaded
-www.ibm.com           # doctype id the Ace HTML mode compares against, never loaded
-fb.me                 # prop-types error message text
+bplugins.com          # Author URI in the plugin header; "Support" and "Products" links in the block's help panel and on the dashboard, opened only on click
+bblockswp.com         # Documentation and demo links in the block's help panel and on the dashboard, opened only on click
+wordpress.org         # "Rate Plugin", plugin-page and review links in the block sidebar and on the dashboard, opened only on click
+facebook.com          # "Join Our Community" link on the dashboard, opened only on click
+reactrouter.com       # React Router error message text in the dashboard bundle
+www.youtube.com       # bpl-tools video link builder in the dashboard bundle; the dashboard sets no video (media.video is empty), so nothing links to or loads it
 bit.ly                # Immer error message text
 # NOT listed on purpose: fonts.googleapis.com. build/view.js (front end) and build/index.js (editor)
 # @import a Google Font when a typography control has a font family chosen, so it is a real request

@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-20T09:47:25+00:00\n"
+"POT-Creation-Date: 2026-12-21T03:04:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: price-calculator\n"
@@ -22,6 +22,163 @@ msgstr ""
 #: build/index.js:1
 #: build/admin/dashboard.js:1
 msgid "Toggle navigation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Lottie Player lets you embed any type of LottieFiles animations into WordPress Gutenberg blocks. Enhances your website with dynamic motion graphics."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "bBlocks enhances the Gutenberg editor with over 60 custom blocks for layout, content, and design, turning it into a powerful WordPress page builder."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "WooCommerce 3D product viewer and 3D model viewer with free AR. Rotate, zoom, place in room. GLB, glTF, OBJ, STL. Block, Elementor, shortcode."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Responsive HTML5 video player for WordPress. Embed MP4, WebM, OGG, YouTube & Vimeo with shortcodes or blocks – customizable, fast, SEO-friendly."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Embed PDF files in WordPress with a responsive PDF viewer, flipbook, shortcode and Gutenberg block, plus print, download and view analytics."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Advanced Post Block lets you add dynamic post grids, lists, sliders, and tickers. Filter content by category, tag, author, or custom post type."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Maximize your WordPress site's potential with our versatile HTML5 Audio Player plugin. Seamlessly play .mp3, .wav, .ogg, and more audio files."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Advance Custom HTML lets you write and display HTML, CSS, PHP, and other code snippets on WordPress with live preview and syntax highlighting."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Embed PDF, Word, Excel & PowerPoint in WordPress. PDF viewer, 3D flipbook and document library with Gutenberg block & Elementor widget."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Create responsive image and content carousels in Gutenberg. Captions, autoplay, effects, navigation – build elegant sliders with no code."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Responsive sliders from images, posts, WooCommerce, videos, feeds or blocks — 50+ templates and AI styling. Block editor & shortcode."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Each one opens on WordPress's own install screen."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Search plugins…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Clear search"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Sort by"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Popular"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Top Rated"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "A–Z"
+msgstr ""
+
+#. %d: Number of plugins. <search /> is replaced with the search term.
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+#, js-format
+msgid "<strong>%d</strong> plugin matching \"<search />\""
+msgid_plural "<strong>%d</strong> plugins matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. %d: Number of plugins.
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+#, js-format
+msgid "<strong>%d</strong> plugin"
+msgid_plural "<strong>%d</strong> plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "No plugins match"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Try a different keyword."
+msgstr ""
+
+#. %s: Plugin rating, e.g. 4.5.
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+#, js-format
+msgid "%s out of 5"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Activate in Plugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "View & Install"
+msgstr ""
+
+#. %s: Number of active installations, e.g. 20k.
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+#, js-format
+msgid "%s+ active installs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Active"
 msgstr ""
 
 #: build/index.js:1
@@ -153,7 +310,7 @@ msgid "All tracking and analytics data"
 msgstr ""
 
 #: build/index.js:1
-#: plugin.php:156
+#: plugin.php:196
 #: build/admin/dashboard.js:1
 msgid "Settings"
 msgstr ""
@@ -188,6 +345,152 @@ msgstr ""
 #: build/index.js:1
 #: build/admin/dashboard.js:1
 msgid "Even if you deactivate or uninstall the plugin, your settings and data stay intact."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Release Notes(Changelog)..."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Watch Tutorial"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Getting Started"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Pick how you'd like to start with the plugin - the steps below adapt to your workflow."
+msgstr ""
+
+#. %s: Getting started tab label.
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+#, js-format
+msgid "Read the %s Documentation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Browse guides, settings reference, and examples for every feature."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Read Documentation →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Watch Tutorial (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Need any Assistance?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Contact Support"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Join Our Community"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Get tutorials, plugin updates, feature announcements, and support from other WordPress users."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Join Now →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Request a Feature"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Have an idea that would make this plugin even better? Let us know, we love hearing from you."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Submit Request →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Loving This Plugin? ⭐"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "We're a small team pouring our heart into this plugin, your honest review keeps us going and helps others discover it. It only takes 30 seconds."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Leave a Review"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Read Documentation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "View Demos"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Plugin active"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+#, js-format
+msgid "Welcome to %s"
+msgstr ""
+
+#. %s: Current user's first name.
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+#, js-format
+msgid "Hi <strong>%s</strong>,"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Watch the quick start video (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Watch quick start · 2 min"
 msgstr ""
 
 #. %s: Background control name, e.g. Background.
@@ -620,14 +923,6 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Help"
-msgstr ""
-
-#: build/index.js:1
-msgid "Read Documentation"
-msgstr ""
-
-#: build/index.js:1
-msgid "Contact Support"
 msgstr ""
 
 #: build/index.js:1
@@ -1157,7 +1452,9 @@ msgid "Flip Left"
 msgstr ""
 
 #: build/index.js:1
-#: plugin.php:100
+#: plugin.php:134
+#: plugin.php:135
+#: plugin.php:178
 #: build/admin/dashboard.js:1
 msgid "Price Calculator"
 msgstr ""
@@ -1179,7 +1476,6 @@ msgid "Unit Price:"
 msgstr ""
 
 #: build/index.js:1
-#: plugin.php:99
 msgid "Price Calculator Settings"
 msgstr ""
 
@@ -1283,7 +1579,87 @@ msgstr ""
 
 #: build/index.js:1
 #: build/admin/dashboard.js:1
+msgid "Our Plugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Welcome"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
 msgid "Plugin settings, including Load Google Fonts"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Let customers slide to a quantity and see their price instantly, including your bulk discounts, right on the page."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Start Now"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Quantity Pricing"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Bulk Discounts"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Slider"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Currency"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Features"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Add the Price Calculator Block"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Open the block editor on any page or post. Click the <strong>+</strong> icon in the top-left corner or type <strong>/Price Calculator</strong> to find and insert the block."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Open Editor"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Set Your Pricing Rules"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Select the block to open its settings in the sidebar. Set the <strong>maximum quantity</strong>, the <strong>unit price</strong> and the <strong>currency</strong>, then add a price rule for each quantity range to offer bulk discounts."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Style It & Publish"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:1
+msgid "Use the Style tab to adjust colors, typography, the slider and the box. Publish, and visitors see their price update as they slide."
 msgstr ""
 
 #: build/index.js:1

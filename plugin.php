@@ -30,7 +30,7 @@ if( !class_exists( 'PCLBPlugin' ) ){
 	 */
 	class PCLBPlugin {
 		/**
-		 * The plugin's page under Tools (?page=price-calculator), which holds its Settings.
+		 * The plugin's dashboard under Tools (?page=price-calculator): Welcome, Settings and Our Plugins.
 		 */
 		const PAGE = 'price-calculator';
 
@@ -45,6 +45,8 @@ if( !class_exists( 'PCLBPlugin' ) ){
 			add_action( 'enqueue_block_editor_assets', [$this, 'enqueueBlockEditorAssets'] );
 			add_action( 'admin_menu', [$this, 'adminMenu'] );
 			add_action( 'admin_enqueue_scripts', [$this, 'adminEnqueueScripts'] );
+			add_filter( 'default_title', [$this, 'defaultTitle'], 10, 2 );
+			add_filter( 'default_content', [$this, 'defaultContent'], 10, 2 );
 
 			add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), [$this, 'pluginActionLinks'] );
 		}
@@ -83,8 +85,41 @@ if( !class_exists( 'PCLBPlugin' ) ){
 		 * @return void
 		 */
 		public function enqueueBlockEditorAssets() {
-			$fonts_url = ! \PCLB\Options::googleFonts() && current_user_can( 'manage_options' ) ? admin_url( 'tools.php?page=' . self::PAGE ) : '';
+			$fonts_url = ! \PCLB\Options::googleFonts() && current_user_can( 'manage_options' ) ? admin_url( 'tools.php?page=' . self::PAGE . '#/settings' ) : '';
 			wp_add_inline_script( 'pclb-price-calculator-editor-script', 'var pclbgooglefontsurl = ' . wp_json_encode( $fonts_url ) . ';', 'before' );
+		}
+
+		/**
+		 * The title of the page that the dashboard's Start Now button opens.
+		 *
+		 * @since 1.2.0
+		 * @param string   $title Default title.
+		 * @param \WP_Post $post  The new post.
+		 * @return string
+		 */
+		public function defaultTitle( $title, $post ) {
+			if ( 'page' === $post->post_type && isset( $_GET['pclb_title'], $_GET['nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['nonce'] ) ), 'pclbCreatePage' ) ) {
+				return sanitize_text_field( wp_unslash( $_GET['pclb_title'] ) );
+			}
+
+			return $title;
+		}
+
+		/**
+		 * The content of the page that the dashboard's Start Now button opens: one Price Calculator block.
+		 * The block comes from here, not from the URL, so the link cannot put other content in the page.
+		 *
+		 * @since 1.2.0
+		 * @param string   $content Default content.
+		 * @param \WP_Post $post    The new post.
+		 * @return string
+		 */
+		public function defaultContent( $content, $post ) {
+			if ( 'page' === $post->post_type && isset( $_GET['pclb_start'], $_GET['nonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['nonce'] ) ), 'pclbCreatePage' ) ) {
+				return '<!-- wp:pclb/price-calculator /-->';
+			}
+
+			return $content;
 		}
 
 		/**
@@ -96,7 +131,7 @@ if( !class_exists( 'PCLBPlugin' ) ){
 		public function adminMenu() {
 			add_submenu_page(
 				'tools.php',
-				__( 'Price Calculator Settings', 'price-calculator' ),
+				__( 'Price Calculator', 'price-calculator' ),
 				__( 'Price Calculator', 'price-calculator' ),
 				'manage_options',
 				self::PAGE,
@@ -105,7 +140,7 @@ if( !class_exists( 'PCLBPlugin' ) ){
 		}
 
 		/**
-		 * Enqueues the Settings page's script and style, on that page only.
+		 * Enqueues the dashboard's script and style, on that page only.
 		 *
 		 * @since 1.2.0
 		 * @param string $hook The current admin page hook suffix.
@@ -126,7 +161,7 @@ if( !class_exists( 'PCLBPlugin' ) ){
 		}
 
 		/**
-		 * Renders the Settings page container, with each saved value and the nonce of its save.
+		 * Renders the dashboard container, with the page data, each saved setting and the nonce of its save.
 		 *
 		 * @since 1.2.0
 		 * @return void
@@ -136,6 +171,11 @@ if( !class_exists( 'PCLBPlugin' ) ){
 				id='pclbDashboard'
 				data-info='<?php echo esc_attr( wp_json_encode( [
 					'version' => PCLB_VERSION,
+					'adminUrl' => admin_url(),
+					'currentUser' => [
+						'name' => wp_get_current_user()->display_name,
+					],
+					'startUrl' => admin_url( 'post-new.php?post_type=page&pclb_start=1&pclb_title=' . rawurlencode( __( 'Price Calculator', 'price-calculator' ) ) . '&nonce=' . wp_create_nonce( 'pclbCreatePage' ) ),
 					'deleteDataOnUninstall' => \PCLB\Options::deleteDataOnUninstall(),
 					'uninstallNonce' => wp_create_nonce( 'pclbSaveUninstallOption' ),
 					'googleFonts' => \PCLB\Options::googleFonts(),
@@ -153,7 +193,7 @@ if( !class_exists( 'PCLBPlugin' ) ){
 		 */
 		public function pluginActionLinks( $links ) {
 			if ( current_user_can( 'manage_options' ) ) {
-				$links['settings'] = sprintf( '<a href="%s">%s</a>', esc_url( admin_url( 'tools.php?page=' . self::PAGE ) ), esc_html__( 'Settings', 'price-calculator' ) );
+				$links['settings'] = sprintf( '<a href="%s">%s</a>', esc_url( admin_url( 'tools.php?page=' . self::PAGE . '#/settings' ) ), esc_html__( 'Settings', 'price-calculator' ) );
 			}
 
 			return $links;

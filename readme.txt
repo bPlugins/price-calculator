@@ -36,7 +36,7 @@ You can create different pricing rules for different quantities. For example, if
 2. Open a post or page in the Gutenberg editor.
 3. Add the **Price Calculator** block from the "Widgets" block category.
 4. Set your pricing rules and adjust the design from the right-side settings sidebar.
-5. Optional: in **Tools > Price Calculator**, turn on **Load Google Fonts** if you want the fonts chosen in the Typography settings to load from Google Fonts (off by default), or turn on **Delete data on uninstall**.
+5. Optional: open **Tools > Price Calculator** for the Welcome page (getting started, changelog, help) and the Settings page. In Settings, turn on **Load Google Fonts** if you want the fonts chosen in the Typography settings to load from Google Fonts (off by default), or turn on **Delete data on uninstall**.
 6. Publish – your calculator is live!
 
 ### Use Cases
@@ -123,7 +123,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 == Changelog ==
 
 = 1.2.0 - 21 Dec 26 =
-* **New:** Settings page (Tools > Price Calculator) with Load Google Fonts and Delete data on uninstall.
+* **New:** Dashboard under Tools > Price Calculator with Welcome, Settings (Load Google Fonts and Delete data on uninstall) and Our Plugins.
 * **Privacy:** Google Fonts are off by default and load only after an administrator turns them on.
 * **Security:** Colour, width, alignment and shadow values are checked before they reach the block's CSS.
 * **Fix:** Scripts and styles are versioned with the plugin version instead of a timestamp.
@@ -204,7 +204,7 @@ Off by default. Fonts load from Google only after an administrator turns on **Lo
 * **Terms of service:** https://developers.google.com/fonts/terms
 * **Privacy policy:** https://policies.google.com/privacy
 
-The links in the block's Help panel (documentation, support, reviews and other plugins) and in this readme open only when clicked.
+The links in the block's Help panel and on the plugin's dashboard (documentation, demos, support, community, reviews and other plugins) and in this readme open only when clicked. The dashboard's images and its list of other plugins are bundled with the plugin, so opening it requests nothing from another server.
 
 
 == Third-Party Libraries ==
@@ -216,6 +216,7 @@ These are compiled into the JavaScript in `build/`. Their readable source is in 
 
 * **Immer 11.2.14:** Updates the price rules in the block settings, compiled into `build/index.js`. MIT. https://github.com/immerjs/immer
 * **dnd kit (core 6.3.1, sortable 10.0.0, modifiers 9.0.0, utilities 3.2.2):** Drag-and-drop sorting of the price rules in the editor. MIT. https://github.com/clauderic/dnd-kit
+* **React Router 7.18.7:** Switches between the dashboard's pages (Welcome, Settings, Our Plugins), compiled into `build/admin/dashboard.js`. MIT. https://github.com/remix-run/react-router
 
 = bpl-tools =
 * Source / GitHub: https://github.com/bPlugins/bpl-tools
